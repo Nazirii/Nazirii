@@ -44,7 +44,7 @@ Runs a teammate's YOLO model on several cameras at once, with batched inference 
 
 ## More
 
-- [Exportise](https://github.com/Nazirii/exportise-backend): **1st place, GDGoC UGM Hackathon.** Export readiness from marketplace reviews.
+- [Exportise](https://github.com/Nazirii/exportise-backend): **1st place, GDGoC UGM Hackathon.** Backend pipeline from marketplace scraping to NER and sentiment models (Transformers), a readiness report and an LLM chat.
 - [Andora](https://github.com/Nazirii/andora-backend): **finalist, IFEST 2026.** Voice assistant for blind and elderly users; I built the retrieval pipeline.
 - [SIRENA](https://github.com/Nazirii/sirena): **semifinalist, Datathon 2026 RISTEK Fasilkom UI.** CCTV safety prototype.
 
