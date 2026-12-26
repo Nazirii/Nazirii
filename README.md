@@ -46,6 +46,6 @@ Runs a teammate's YOLO model on several cameras at once, with batched inference 
 
 - [Exportise](https://github.com/Nazirii/exportise-backend): **1st place, GDGoC UGM Hackathon.** Backend pipeline from marketplace scraping to NER and sentiment models (Transformers), a readiness report and an LLM chat.
 - [Andora](https://github.com/Nazirii/andora-backend): **finalist, IFEST 2026.** Voice assistant that helps blind and elderly users with scholarship paperwork. I built the RAG pipeline (structure-aware chunking, OpenAI embeddings, pgvector) and the first agent tools to read PDFs, fill Word letters and send them.
-- [SIRENA](https://github.com/Nazirii/sirena): **semifinalist, Datathon 2026 RISTEK Fasilkom UI.** Realtime CCTV safety prototype. I built the backend: person tracking, batched pose estimation and WebSocket phone alerts with video clips from before and after the event.
+- [SIRENA](https://github.com/Nazirii/sirena): **semifinalist, Datathon 2026 RISTEK Fasilkom UI.** Realtime pipeline for workplace accident detection from CCTV (prototype). I built the backend: person tracking, batched pose estimation and WebSocket phone alerts with video clips from before and after the event.
 
 <sub>Flood sample image: FloodNet, CDLA-Permissive 1.0.</sub>
