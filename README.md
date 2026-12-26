@@ -2,7 +2,7 @@
 
 Software Engineering student at Universitas Gadjah Mada. I build machine learning models and the backends that put them to use.
 
-I am looking for a Data Science, Machine Learning or Data Engineering internship.
+
 
 [naziri.me](https://www.naziri.me) · [LinkedIn](https://www.linkedin.com/in/adib-naziri-76375b455)
 
