@@ -39,7 +39,7 @@ Runs a teammate's YOLO model on several cameras at once, with batched inference 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Toko Fitri Jaya POS](https://github.com/Nazirii/toko-fitri-jaya) | Offline-first point of sale for a grocery store. Freelance, built alone. | Go, PostgreSQL, Svelte |
+| [Toko Fitri Jaya POS](https://github.com/Nazirii/toko-fitri-jaya) | Offline-first point of sale for a grocery store. Freelance. | Go, PostgreSQL, Svelte |
 | [SIPELITA](https://github.com/Nazirii/sipelita-backend) | Scores and ranks regional environmental reports, for Kementerian Lingkungan Hidup. | Laravel, Next.js |
 
 ## More
